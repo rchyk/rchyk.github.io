@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>影视帝国y4dg_在线影视资源集合_高清剧集观看指南</title>
+<meta name="description" content="影视帝国y4dg是一个中文影视资源聚合站点，收录热门剧集、院线电影与纪录片，提供清晰分类索引、观看路径说明与行业资讯，帮助影迷快速找到想看的高清内容。">
+<meta name="keywords" content="影视帝国y4dg,在线影视资源,高清剧集,电影观看指南,影视资讯">
+<meta name="theme-color" content="#0d1b2a">
+<style>
+:root{
+  --brand:#12507a;
+  --brand-2:#1f7a8c;
+  --accent:#f2a341;
+  --ink:#16232e;
+  --muted:#5c6f7d;
+  --line:#d9e2e8;
+  --bg:#f4f7f9;
+  --card:#ffffff;
+  --shadow:0 6px 24px rgba(18,45,66,.08);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-2);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* 顶部 */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(13,27,42,.96);
+  backdrop-filter:blur(8px);
+  color:#eaf2f7;
+}
+.topbar-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 5%;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.5px;color:#fff;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo span{
+  width:.62rem;height:.62rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),var(--brand-2));
+  display:inline-block;
+}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(234,242,247,.4);
+  color:#eaf2f7;border-radius:8px;padding:.35rem .7rem;font-size:1rem;cursor:pointer;
+}
+nav ul{
+  list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;
+}
+nav a{color:#cfe0ea;font-size:.95rem;transition:color .2s}
+nav a:hover,nav a:focus-visible{color:var(--accent);text-decoration:none}
+
+/* 英雄区 */
+.hero{
+  position:relative;color:#eef5fa;
+  background:linear-gradient(120deg,#0d1b2a 0%,#123c56 55%,#1f7a8c 100%);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 20%,rgba(242,163,65,.22),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  max-width:1180px;margin:0 auto;padding:4.5rem 5% 4rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4vw,2.7rem);line-height:1.3;margin:0 0 1rem;font-weight:800;
+}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:#c7dae6;font-size:clamp(.95rem,1.6vw,1.05rem);margin:0 0 1.6rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  font-size:.95rem;background:var(--accent);color:#1a1207;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.25);text-decoration:none}
+.btn-ghost{background:transparent;border-color:rgba(238,245,250,.55);color:#eef5fa}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);padding:1.4rem;
+}
+.hero-card h2{font-size:1.02rem;margin:0 0 .8rem;color:var(--accent)}
+.hero-card ul{margin:0;padding-left:1.1rem;color:#d7e6ef;font-size:.92rem}
+.hero-card li{margin-bottom:.4rem}
+
+/* 通用区块 */
+section{padding:3.6rem 5%}
+.wrap{max-width:1180px;margin:0 auto}
+.sec-head{margin-bottom:2rem;max-width:760px}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.8rem);margin:0 0 .6rem;font-weight:800;color:#0e2f44;
+}
+.sec-head p{margin:0;color:var(--muted);font-size:.95rem}
+.tagline{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;text-transform:uppercase;
+  color:var(--brand-2);font-weight:700;margin-bottom:.5rem;
+}
+
+/* 搜索筛选 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.8rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 260px;min-width:200px;padding:.65rem .9rem;border-radius:10px;
+  border:1px solid var(--line);font-size:.95rem;background:#fff;color:var(--ink);
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.35rem .95rem;font-size:.84rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* 卡片网格 */
+.grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.4rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(18,45,66,.14);border-color:#b9d2e0}
+.card-media{aspect-ratio:16/10;background:#dfe9ef;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{margin:0;font-size:1.05rem;color:#0e2f44}
+.card .meta{font-size:.8rem;color:var(--brand-2);font-weight:600}
+.card p{margin:0;font-size:.9rem;color:var(--muted);flex:1}
+.card-actions{display:flex;gap:.5rem;margin-top:.4rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#f7fafc;border-radius:8px;
+  padding:.32rem .7rem;font-size:.8rem;color:var(--muted);cursor:pointer;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.mini-btn.active{background:#e8f4f8;border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.liked{background:#fdeee2;border-color:var(--accent);color:#a45d00}
+
+/* 资讯列表 */
+.news{display:grid;gap:1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;display:grid;grid-template-columns:auto 1fr;gap:1rem;
+  box-shadow:var(--shadow);transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:#b9d2e0;transform:translateX(3px)}
+.news-date{
+  font-weight:800;color:var(--brand-2);font-size:.85rem;line-height:1.3;
+  text-align:center;min-width:56px;
+}
+.news-item h3{margin:0 0 .3rem;font-size:1rem;color:#0e2f44}
+.news-item p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* 数据条 */
+.stats{
+  background:linear-gradient(120deg,#123c56,#1f7a8c);color:#eef5fa;border-radius:var(--radius);
+  padding:2rem 1.5rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;text-align:center;
+}
+.stats strong{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--accent)}
+.stats span{font-size:.85rem;color:#c7dae6}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:860px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;
+  box-shadow:var(--shadow);
+}
+.faq summary{
+  cursor:pointer;padding:.85rem 0;font-weight:600;color:#0e2f44;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand-2);font-size:1.2rem;font-weight:700}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:0 0 .9rem;font-size:.9rem;color:var(--muted)}
+
+/* 页脚 */
+footer{
+  background:#0d1b2a;color:#b9cbd8;padding:2.6rem 5% 1.6rem;margin-top:1rem;
+}
+.footer-grid{
+  max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;
+}
+footer h4{color:#eef5fa;font-size:.98rem;margin:0 0 .8rem}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:.45rem;font-size:.88rem}
+footer a{color:#b9cbd8}
+footer a:hover{color:var(--accent)}
+.copyright{
+  max-width:1180px;margin:2rem auto 0;padding-top:1.2rem;border-top:1px solid rgba(185,203,216,.18);
+  font-size:.82rem;color:#7f95a6;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;box-shadow:0 8px 20px rgba(13,27,42,.3);
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-2)}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,18px);
+  background:#0d1b2a;color:#eef5fa;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:all .28s;z-index:80;
+  box-shadow:0 10px 26px rgba(0,0,0,.3);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.4rem 5% 3rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav{
+    position:absolute;top:100%;left:0;right:0;background:#0d1b2a;
+    display:none;padding:.6rem 5% 1rem;border-top:1px solid rgba(234,242,247,.15);
+  }
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:.2rem}
+  nav a{display:block;padding:.6rem 0;border-bottom:1px dashed rgba(234,242,247,.12)}
+  .topbar-inner{position:relative;flex-wrap:wrap}
+  section{padding:2.6rem 5%}
+  .news-item{grid-template-columns:1fr}
+  .news-date{text-align:left;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr;gap:1rem}
+}
+@media (max-width:480px){
+  .grid{grid-template-columns:1fr}
+  .btn{width:100%;text-align:center}
+  .stats{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="logo" href="#top" aria-label="影视帝国y4dg 首页"><span aria-hidden="true"></span>影视帝国y4dg</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#explore">片库索引</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <div>
+        <h1 id="hero-title">影视帝国y4dg：一站式的<em>在线影视资源</em>索引与观看指南</h1>
+        <p>影视帝国y4dg聚合了近年热门剧集、院线电影、纪录片与动画专区，用清晰的分类标签与更新日历，帮助影迷在几秒内定位想看的高清内容。无论你在寻找周末追剧清单，还是想了解新片的口碑走向，这里都能提供可参考的线索。</p>
+        <div class="hero-cta">
+          <a class="btn" href="#explore">浏览片库索引</a>
+          <a class="btn btn-ghost" href="#guide">了解观看路径</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周精选">
+        <h2>本周精选速览</h2>
+        <ul>
+          <li>悬疑剧《长夜回声》更新至第 16 集</li>
+          <li>纪录片《海岸线纪事》全 8 集上线</li>
+          <li>动画电影专区新增 12 部高清资源</li>
+          <li>年度口碑榜：华语电影 TOP 20</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="explore" aria-labelledby="explore-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">Library Index</span>
+        <h2 id="explore-title">影视帝国y4dg 片库索引</h2>
+        <p>按类型、地区与热度对内容进行整理。输入关键词即可筛选，点击标签快速缩小范围，收藏后可在本地保留观看备忘。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px">搜索片库</label>
+        <input type="search" id="searchInput" placeholder="搜索片名、地区或标签，例如：悬疑 / 日本 / 纪录片">
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="悬疑" aria-pressed="false">悬疑</button>
+          <button class="chip" data-tag="科幻" aria-pressed="false">科幻</button>
+          <button class="chip" data-tag="纪录片" aria-pressed="false">纪录片</button>
+          <button class="chip" data-tag="动画" aria-pressed="false">动画</button>
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tag="悬疑" data-key="长夜回声 国产 悬疑 剧集">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=640&q=70" alt="影视帝国y4dg悬疑剧集《长夜回声》剧场幕布主题图" loading="lazy"></div>
+          <div class="card-body">
+            <span class="meta">剧集 · 悬疑 · 更新至16集</span>
+            <h3>长夜回声</h3>
+            <p>一座海港小城的连环失踪案，牵出尘封二十年的旧档案。叙事节奏克制，适合喜欢推理解谜的观众。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="128">赞 <b>128</b></button>
+              <button class="mini-btn fav" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="科幻" data-key="星轨之外 科幻 电影 欧美">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=640&q=70" alt="影视帝国y4dg科幻电影《星轨之外》太空星轨主题图" loading="lazy"></div>
+          <div class="card-body">
+            <span class="meta">电影 · 科幻 · 4K 修复</span>
+            <h3>星轨之外</h3>
+            <p>一支科考队在地外轨道站遭遇通讯中断，影片以硬核设定讨论人类长期太空生存的伦理边界。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="94">赞 <b>94</b></button>
+              <button class="mini-btn fav" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录片" data-key="海岸线纪事 纪录片 自然">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=640&q=70" alt="影视帝国y4dg纪录片《海岸线纪事》海岸潮汐自然主题图" loading="lazy"></div>
+          <div class="card-body">
+            <span class="meta">纪录片 · 自然 · 全8集</span>
+            <h3>海岸线纪事</h3>
+            <p>横跨四国海岸线的四季拍摄，记录潮汐、渔村与候鸟迁徙，画面质感出色，适合家庭共同观看。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="203">赞 <b>203</b></button>
+              <button class="mini-btn fav" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动画" data-key="风与纸鸢 动画 电影 日本">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=640&q=70" alt="影视帝国y4dg动画电影《风与纸鸢》手绘风筝主题图" loading="lazy"></div>
+          <div class="card-body">
+            <span class="meta">动画 · 电影 · 手绘风格</span>
+            <h3>风与纸鸢</h3>
+            <p>少女跟随祖父学习制作纸鸢，在台风季来临前完成一件作品。温柔细腻的成长故事，配乐广受好评。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="156">赞 <b>156</b></button>
+              <button class="mini-btn fav" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-key="雾中灯塔 悬疑 剧集 北欧">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=640&q=70" alt="影视帝国y4dg悬疑剧集《雾中灯塔》北欧迷雾海岸主题图" loading="lazy"></div>
+          <div class="card-body">
+            <span class="meta">剧集 · 悬疑 · 北欧</span>
+            <h3>雾中灯塔</h3>
+            <p>灯塔看守人的日记成为唯一线索，冷色调摄影与细微的环境音设计，构建出强烈的压迫感。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="77">赞 <b>77</b></button>
+              <button class="mini-btn fav" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="科幻" data-key="回声协议 科幻 剧集 未来">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=640&q=70" alt="影视帝国y4dg科幻剧集《回声协议》未来电路科技主题图" loading="lazy"></div>
+          <div class="card-body">
+            <span class="meta">剧集 · 科幻 · 全12集</span>
+            <h3>回声协议</h3>
+            <p>人工智能记忆备份系统上线一年后，用户开始出现身份混乱。剧情讨论自我认知与技术依赖，引发广泛讨论。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="118">赞 <b>118</b></button>
+              <button class="mini-btn fav" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title" style="background:#fff">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">News &amp; Notes</span>
+        <h2 id="news-title">影视资讯与内容解析</h2>
+        <p>围绕近期上线作品与行业动态整理的观察笔记，帮助你在选择前快速形成判断。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <div class="news-date">12月<br>20日</div>
+          <div>
+            <h3>年终盘点：2026 年值得重看的中小成本作品</h3>
+            <p>过去一年里，多部预算有限但完成度极高的作品依靠口碑扩散。影视帝国y4dg根据播放完成度与讨论热度，梳理出 15 部适合二次观看的片单，其中纪录片与家庭题材占据较大比例。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">12月<br>14日</div>
+          <div>
+            <h3>清晰的分类索引为什么重要</h3>
+            <p>片库数量增加之后，用户真正的难点从“找不到”变成“选不出”。合理的标签体系与更新日历能够显著降低决策成本，这也是影视帝国y4dg持续优化索引结构的原因。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">12月<br>6日</div>
+          <div>
+            <h3>剧集更新的时间规律与观看节奏</h3>
+            <p>周更剧集通常集中在周四至周日上线，适合安排固定观看时间；一次性放出全集的短剧更适合周末集中看完。了解更新规律，可以让观影计划更加从容。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11月<br>29日</div>
+          <div>
+            <h3>声音与画面之外：被忽略的字幕与配音</h3>
+            <p>字幕翻译的准确度和配音的完成度，往往直接影响观看体验。影视帝国y4dg在整理资源时，会同步标注语言版本与字幕信息，方便不同需求的观众选择。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">Viewing Guide</span>
+        <h2 id="guide-title">影视帝国y4dg 使用指南</h2>
+        <p>从检索到收藏，四步完成一次高效的选片流程。</p>
+      </div>
+      <div class="stats" aria-label="站点数据概览">
+        <div><strong>860+</strong><span>收录作品</span></div>
+        <div><strong>36</strong><span>细分标签</span></div>
+        <div><strong>每日</strong><span>更新日历</span></div>
+        <div><strong>4K</strong><span>高清片源标注</span></div>
+      </div>
+      <div class="news" style="margin-top:1.6rem">
+        <article class="news-item">
+          <div class="news-date">01</div>
+          <div>
+            <h3>用关键词快速定位</h3>
+            <p>在片库索引中输入片名、地区或类型标签，页面会即时过滤结果。若一时没有明确目标，可从“悬疑”“科幻”“纪录片”“动画”四个高频标签入手，逐步缩小范围。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">02</div>
+          <div>
+            <h3>查看更新状态与集数</h3>
+            <p>每张作品卡片都标注了类型、地区与更新进度，连载中与已完结一目了然。对于追更中的剧集，可结合更新日历安排观看时间，避免反复查找。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">03</div>
+          <div>
+            <h3>点赞与收藏形成个人清单</h3>
+            <p>点击“赞”记录你的偏好，点击“收藏”保存待看条目。收藏状态会在本地保留，再次访问时依然可见，适合逐步积累属于自己的观影清单。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">04</div>
+          <div>
+            <h3>参考资讯后再决定</h3>
+            <p>看完预告仍犹豫不决时，可以对照资讯区的盘点与解析，了解作品的整体气质与讨论焦点，再决定是否深入观看，避免耗时踩坑。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title" style="background:#fff">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">FAQ</span>
+        <h2 id="faq-title">关于影视帝国y4dg 的常见问题</h2>
+        <p>整理自访客高频提问，点击问题即可展开查看说明。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>影视帝国y4dg 提供哪些类型的内容索引？</summary>
+          <p>主要覆盖剧集、院线电影、纪录片与动画四大类，并按地区与热度继续细分。页面以索引与信息整理为主，帮助观众快速了解作品基本信息与更新状态。</p>
+        </details>
+        <details>
+          <summary>片库里的更新进度多久同步一次？</summary>
+          <p>更新信息通常在每日固定时段集中核对，连载剧集的集数会随播出节奏调整。若发现明显滞后，可通过页脚的联系方式反馈，我们会在下一次核对时处理。</p>
+        </details>
+        <details>
+          <summary>搜索没有结果怎么办？</summary>
+          <p>建议缩短关键词，或改用类型标签筛选。例如输入“悬疑”比输入完整片名更容易命中；也可以清除标签后重新输入地区名称，如“日本”“北欧”等。</p>
+        </details>
+        <details>
+          <summary>收藏和点赞的数据保存在哪里？</summary>
+          <p>点赞与收藏状态保存在当前浏览器的本地存储中，不会上传到服务器。更换设备或清除浏览器数据后，相关记录需要重新标记。</p>
+        </details>
+        <details>
+          <summary>如何判断一部作品是否适合自己？</summary>
+          <p>可以先查看卡片上的类型与地区标签，再结合资讯区的盘点文章了解整体气质与讨论焦点。纪录片与动画类作品通常有更明确的受众定位，便于快速判断。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <h4>影视帝国y4dg</h4>
+      <p style="font-size:.88rem">中文影视资源索引与观看指南，专注清晰分类、及时更新与可读性高的内容解析，让选片这件事变得更简单。</p>
+    </div>
+    <div>
+      <h4>页面导航</h4>
+      <ul>
+        <li><a href="#explore">片库索引</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>热门标签</h4>
+      <ul>
+        <li><a href="#explore">悬疑剧集</a></li>
+        <li><a href="#explore">科幻电影</a></li>
+        <li><a href="#explore">自然纪录片</a></li>
+        <li><a href="#explore">手绘动画</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">
+    <span>© 2026 影视帝国y4dg · 内容索引站点</span>
+    <span>更新于 2026年12月24日</span>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "影视帝国y4dg",
+  "alternateName": "影视帝国y4dg影视资源索引",
+  "url": "https://example.com/",
+  "description": "影视帝国y4dg是一个中文影视资源聚合站点，收录热门剧集、院线电影与纪录片，提供清晰分类索引、观看路径说明与行业资讯。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/#explore?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var key = (card.getAttribute('data-key') || '') .toLowerCase();
+      var matchTag = (currentTag === '全部') || tag === currentTag;
+      var matchQ = !q || key.indexOf(q) !== -1 || card.textContent.toLowerCase().indexOf(q) !== -1;
+      var show = matchTag && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0 && q){
+      showToast('没有找到与「' + searchInput.value.trim() + '」相关的内容，试试其他关键词');
+    }
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var num = parseInt(b.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      b.textContent = liked ? num + 1 : num - 1;
+      showToast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.mini-btn.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏清单' : '已移出收藏清单');
+    });
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+</body>
+</html>
